@@ -1,0 +1,4 @@
+#ifndef INSCRIPTION_H
+#define INSCRIPTION_H
+
+#endif // INSCRIPTION_H
